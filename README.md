@@ -109,12 +109,12 @@ My projects range from offline Android applications and distributed knowledge sy
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=CodeWithAnkan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=CodeWithAnkan&layout=compact&theme=tokyonight&hide_border=true" alt="Repository language distribution" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CodeWithAnkan&theme=tokyonight" alt="GitHub statistics" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=CodeWithAnkan&theme=tokyonight" alt="Repository language distribution" />
 
 <img width="70%" src="https://streak-stats.demolab.com?user=codewithankan&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 
-[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=CodeWithAnkan&theme=tokyo-night&hide_border=true)](https://github.com/CodeWithAnkan)
+[![Activity overview](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CodeWithAnkan&theme=tokyonight)](https://github.com/CodeWithAnkan)
 
 <img width="100%" src="https://raw.githubusercontent.com/CodeWithAnkan/CodeWithAnkan/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" />
 
